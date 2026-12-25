@@ -43,5 +43,22 @@ h1{font-size:36px;margin:10px 0}
 <p>ابعتيلنا سن طفلك وهنقولك أنسب مجموعة ليه</p>
 <a class="btn" href="https://wa.me/201144533168">كلمينا واتساب دلوقتي</a>
 </div>
-</body>
+<div class="card">
+<h2>الحصص 🔒</h2>
+<p>الحصة الأولى - تجريبية</p>
+<button class="btn" onclick="openLesson()">فتح الحصة</button>
+<div id="lesson1" style="display:none">
+<p>✅ الكود صح، هنا هيظهر الفيديو</p>
+</div>
+</div>
+<script>
+function openLesson(){
+let c = prompt("اكتب كود الحصة");
+if(c === "1234"){
+document.getElementById("lesson1").style.display = "block";
+} else {
+alert("الكود غلط");
+}
+}
+</script></body>
 </html>      
